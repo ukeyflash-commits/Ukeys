@@ -9,9 +9,14 @@ node_modules/
 gangster@*
 
 *.bak*
+*.bakup*
 *.save*
 server_do_QR_versia2.js
+server_v2*.js
+server_v3*.js
 public/html/
 *.zip
 *.rar
 *.7z
+*.log
+visits.json
