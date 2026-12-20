@@ -3,10 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="UKeys — USB-ключи для любых задач. Восстановление, безопасность, диагностика.">
-    <title>Магазин | UKeys — USB-ключи под любые задачи</title>
+    <title>Загрузочные USB-ключи UKeys — восстановление Windows и сброс паролей | UKeys</title>
+    <meta name="description" content="Загрузочные флешки UKey: восстановление Windows, сброс пароля, спасение файлов с битой системы, установка Win 7-11. Работают без интернета. Подойдёт даже новичку — закажите UKey и восстановите систему и ваши данные за 15 минут!">
+    <meta name="keywords" content="загрузочная флешка, usb ключ, восстановление windows, сброс пароля,вытащить данные с HDD, ukey, winpe">
+
+        <meta name="google-site-verification" content="IkfSw4hbcAfdFHHBPKmeqj12w7_SSnqT9s_ZNhYibqA" />
+<!--наш ключ к успеху!ДОБАВИЛ ЗНАЧКИ -->
+<link rel="icon" href="/img/favicon_io/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon_io/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon_io/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/favicon_io/apple-touch-icon.png">
+<link rel="manifest" href="/img/favicon_io/site.webmanifest">
+
+
     <style>
-        /* ===== БАЗА ===== */
+        /* Bismillyahi ===== БАЗА ===== */
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -35,7 +46,7 @@
             content: "";
             position: fixed;
             inset: -40px;
-            background: url("../img/FON1.jpg") center/cover no-repeat fixed;
+            background: url("/img/FON1.jpg") center/cover no-repeat fixed;
             filter: blur(14px) brightness(0.65) saturate(1.2);
             transform: scale(1.08);
             z-index: -2;
@@ -157,7 +168,8 @@
             transform: translateX(3px);
         }
 
-        .dropdown:hover .dropdown-content,
+    /*   .dropdown:hover .dropdown-content,*/
+
         .dropdown.active .dropdown-content { display: block; }
 
         /* ===== КОРЗИНА ===== */
@@ -242,7 +254,7 @@
             backdrop-filter: blur(20px) saturate(160%);
             -webkit-backdrop-filter: blur(20px) saturate(160%);
             box-shadow: var(--glass-shadow);
-            transition: all 0.1s,cubic-bezier(0.25,0.8,0.25,1);
+            transition: all 0.3s cubic-bezier(0.25,0.8,0.25,1);
             display: flex;
             flex-direction: column;
         }
@@ -734,11 +746,14 @@
 }
 
 .site-footer__line {
-    color: rgba(255, 255, 255, 0.45);   /* серый */
+    color: rgba(255, 255, 255, 0.45);
     font-size: 0.72rem;
     line-height: 1.6;
-    margin-bottom: 8px;
+    margin: 0 auto 8px auto;
     letter-spacing: 0.2px;
+    max-width: 85%;
+    text-align: justify;
+    text-align-last: center;
 }
 
 .site-footer__line a {
@@ -819,27 +834,33 @@
 
 <div class="header">
     <div class="nav-container">
-        <a href="#" class="logo">💻 <span>UKey's</span> ключи безопасности </a><!--наш ключ к успеху! -->
+        <a href="#" class="logo">💻 <span>UKey's</span>ваши ключи безопасности</a><!--наш ключ к успеху! -->
 
         <div class="dropdown">
             <button class="dropbtn">📂 Каталог ▼</button>
             <div class="dropdown-content">
                 <a href="#" onclick="filterProducts('all'); return false;">📱 Все товары</a>
                 <a href="#" onclick="filterProducts('usb'); return false;">💻 USB ключи</a>
-                <a href="/shop/soft_kali_full.html">🎧 Аксессуары</a>
-                <a href="/shop/soft_kali_gl.html">💿 Софт</a>
+                <a href="/soft_kali_full.html">🎧 Kali_Linux</a>
+                <a href="/soft_kali_gl.html">💿 Kali_Review_Soft</a>
+                <a href="#">🦠Anti_Virus_help</a>
             </div>
         </div>
 
-        <div class="cart-icon" onclick="openCart()">
+
+
+<div class="cart-icon" onclick="openCart()">
             🛒
             <span class="cart-count" id="cartCount">0</span>
         </div>
     </div>
 </div>
 
+
+
 <div class="container">
-    <h1>🔥 Лучшие сборки UKey's</h1>
+    <h1>Загрузочные USB-ключи UKey для восстановления и безопасности ваших данных</h1>
+
     <div class="products-grid" id="productsGrid"></div>
 </div>
 
@@ -861,7 +882,7 @@
             <form id="orderForm">
                 <input type="text" id="customerName" placeholder="Ваше имя *" required>
                 <input type="tel" id="customerPhone" placeholder="Телефон *" required>
-                <input type="email" id="customerEmail" placeholder="Email (для отправки чека)" required>
+                <input type="email" id="customerEmail" placeholder="Введите Email для получения Ukey" required>
                 <button type="submit">✅ Собрать ваш UKey</button>
             </form>
         </div>
@@ -879,64 +900,71 @@
     const products = [
         {
             id: 1,
-            name: "UKey быстрый старт",
-            price: 500,
+            name: "Ukey CORE",
+            price: 1500,
             category: "usb",
             emoji: "💻",
-            video: "../img/key1.mp4",//ВИДЕО ДЛЯ ТОВАРА
-            desc: "Загрузочная флешка с образом PE для восстановления системы",
-            longDesc: "Универсальный загрузочный ключ на базе  Preinstallation Environment. Позволяет загрузить компьютер даже при полностью нерабочей системе и восстановить доступ к данным, сбросить пароли, вылечить вирусы и переустановить Windows.",
+            video: "/img/key1.mp4",//ВИДЕО ДЛЯ ТОВАРА
+            desc: "Загрузочная флешка для быстрого восстановления вашей системы и спасения ваших данных с поврежденных,зараженных компьютеров *",
+            longDesc: "Универсальный загрузочный ключ на базе PE с уже настроенными инструментами: вставил,загрузился,начал восстановление.В комплекте лучшие Антивирусные утилиты (Cure_IT,Kaspersky Virus Removal Tool) - позволяют безопасно вылечить вирусы, Ukey CORE позволяет загрузить компьютер даже при полностью нерабочей системе и восстановить доступ к вашим данным и сохранения их в безопасном месте, сбросить пароль администратора любой сложности (1 минута!!!), переустановить Windows,анализ и перехват WI-FI траффика,Ukey - ваша цифровая безопасность и спокойствие за сохранность вашей информации",
             features: [
                 "Загрузка на любом ПК за 15 секунд",
-                "Сброс забытого пароля без потери данных",
+                "Сброс ЛЮБОГО пароля без потери данных",
                 "Извлечение файлов с битой системы",
-                "Антивирусные сканеры и утилиты лечения",
+                "Новейшие антивирусные сканеры и утилиты лечения",
                 "Установка операционных систем Win 7, 8, 10, 11",
-                "Работает без интернета"
+                "Анализ и перехват траффика WI-FI",
+                "Работает без интернета",
+                "На любом железе *"
             ],
             specs: {
                 "Объём": "от 4 ГБ",
                 "Интерфейс": "USB 3.0",
                 "Формат": "Загрузочный (UEFI + Legacy)",
-                "Для кого": "Любой человек :)Домашние мастера, IT-специалисты"
+                "Для кого": "Любой пользователь ПК"
             }
         },
 
         {
             id: 3,
-            name: "Ukey WPE PRO",
+            name: "Ukey ULTIMATE",
             price: 2500,
             category: "usb",
             emoji: "⚡",
-            video: "../img/nindza.mp4",
-            desc: "Профессиональная версия WinPE с расширенным софтом",
-            longDesc: "Расширенная версия Ukey Win PE с профессиональным набором утилит для восстановления данных, ремонта жёстких дисков, разметки разделов, клонирования систем и глубокой диагностики. Идеальна для сервисных центров.",
+            video: "/img/nindza.mp4",
+            desc: "Профессиональная версия Ukey ULTIMATE с расширенным софтом, полный контроль над любым компьютером ",
+            longDesc: "Расширенная версия Ukey ULTIMATE с профессиональным набором утилит для восстановления данных,в комплекте лучшие антивирусные утилиты (Cure_IT,Kaspersky Virus Removal Tool) - позволяют безопасно вылечить вирусы извлечения информации с неработающих компьютеров, ремонта жёстких дисков, разметки разделов, клонирования систем и глубокой диагностики. Анализ и перехват WI-FI траффика. Идеальна для  домашнего использования, а также для всех, кому важна сохранность и безопасность своей информации в любых непредсказуемых ситуациях, поломках и сбоях компьютера, вирусных атаках. Ukey - всегда под рукой - ключ к восстановлению работоспособности любого компьютера за 15 минут ",
             features: [
-                "Полнейший набор лучших программ",
+                "Полнейший набор проверенных, лучших программ",
+                "Сброс забытого(неизвестного) пароля без потери данных",
                 "Программы восстановления данных ",
                 "Клонирование и разметка дисков",
                 "Тест HDD/SSD на ошибки (SSD, HDD)",
                 "Офисный пакет в комплекте",
-                "Средства бесследного удаления  информации(bonus)",
+                "Средства бесследного удаления информации щредер(bonus)",
+                "Извлечение файлов с битой системы",
+                "Антивирусные сканеры и утилиты лечения",
+                "Установка операционных систем Win 7, 8, 10, 11",
+                "Работает без интернета",
                 "Приоритетная поддержка 24/7"
             ],
             specs: {
                 "Объём": " от 16 ГБ",
                 "Интерфейс": "USB 3.1",
                 "Формат": "Загрузочный (UEFI + Legacy)",
-                "Для кого": "Любой человек ,Сервисные центры , IT-отделы"
+                "Для кого": "Любой человек знакомый с компьютером , Системные администраторы, Мастера по ремонту ПК ,Специалисты IT отделов "
             }
         },
 
         {
             id: 2,
-            name: "UKey Kalinux",
-            price: 1000,
+            name: "Подробные инструкции",
+            price: 1,
             category: "usb",
             emoji: "🐧",
-            video: "../img/kali.mp4",
-            desc: "Загрузочная флешка с Kali Linux для тестов на проникновение",
-            longDesc: "Профессиональный дистрибутив Kali Linux на загрузочной флешке. Полный набор инструментов для пентеста, аудита безопасности, тестирования Wi-Fi и анализа сетей. Запускается прямо с флешки, не затрагивая основную систему.",
+            video: "/img/comp2.mp4",
+            desc: "",
+            longDesc: "Подробные инструкции по всем методам установки.",
             features: [
                 "Более 600 инструментов для пентеста",
                 "Тестирование Wi-Fi и сетей",
@@ -949,7 +977,7 @@
                 "Объём": "от 16 ГБ",
                 "Интерфейс": "USB 3.0",
                 "Формат": "Загрузочный (UEFI + Legacy)",
-                "Для кого": "Пентестеры, специалисты по безопасности"
+                "Для кого": "Для всех"
             }
         },
 
@@ -976,13 +1004,17 @@
             });
 
             if (!response.ok) {
+
                 const error = await response.json().catch(() => ({}));
                 throw new Error(error.message || 'Ошибка отправки');
             }
 
             const result = await response.json();
             console.log('✅ Заказ отправлен:', result);
-            return true;
+            if (result.payPageUrl){
+            window.location.href = result.payPageUrl;
+
+            return true;}
         } catch (error) {
             console.error('❌ Ошибка отправки заказа:', error);
             return false;
@@ -992,32 +1024,45 @@
     // ========================================
     // ФУНКЦИИ МАГАЗИНА этот класс овечет class="product-image(product-image ----видео там на карточку берётся из ${product.id})
     // ========================================
+function displayProducts() {
+    const grid = document.getElementById("productsGrid");
+    const filteredProducts = currentFilter === "all"
+        ? products.slice(0, 3)
+        : products.filter(p => p.category === currentFilter);
 
-    function displayProducts() {
-        const grid = document.getElementById("productsGrid");
-        const filteredProducts = currentFilter === "all"
-            ? products.slice(0, 3)
-            : products.filter(p => p.category === currentFilter);
+    grid.innerHTML = filteredProducts.map(product => `
+        <div class="product-card">
+            <div class="product-image" onclick="showProductDetails(${product.id})">
+                <video autoplay loop muted playsinline>
+                    <source src="${product.video}" type="video/mp4">
+                </video>
+            </div>
+            <div class="product-info">
+                <div class="product-title">${product.name}</div>
+                <div class="product-price">${product.price.toLocaleString('ru-RU')} ₽</div>
+                <div class="product-desc">${product.desc}</div>
 
-        grid.innerHTML = filteredProducts.map(product => `
-            <div class="product-card">
-                <div class="product-image" onclick="showProductDetails(${product.id})"><video autoplay loop muted playsinline><source src="${product.video}" type="video/mp4"></video></div>
-                <div class="product-info">
-                    <div class="product-title">${product.name}</div>
-                    <div class="product-price">${product.price.toLocaleString('ru-RU')} ₽</div>
-                    <div class="product-desc">${product.desc}</div>
-                    <div class="product-actions">
-                        <button class="btn-details" onclick="showProductDetails(${product.id})">
-                            📖 Подробнее
-                        </button>
-                        <button class="add-to-cart" onclick="addToCart(${product.id})">
-                            🛒 В корзину
-                        </button>
-                    </div>
+                <div class="product-actions">
+                    ${product.id !== 2 ? `
+                    <button class="btn-details" onclick="showProductDetails(${product.id})">
+                        📖 Подробнее
+                    </button>
+                    <button class="add-to-cart" onclick="addToCart(${product.id})">
+                        🛒 В корзину
+                    </button>
+                    ` : ""}
+                    
+                    ${product.id === 2 ? `
+                    <a href="/guides.html" class="btn-details"
+                       style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;flex:1;">
+                        📚 Подробные инструкции
+                    </a>` : ""}
                 </div>
             </div>
-        `).join("");
-    }
+        </div>
+    `).join("");
+}
+
 
     function filterProducts(category) {
         currentFilter = category;
@@ -1092,7 +1137,7 @@ function addToCart(productId) {
 
     if (cartItem) {
         // Товар уже в корзине — больше 1 шт. нельзя
-        showNotification(`⚠️ ${product.name} уже в корзине (макс. 1 шт.)`);
+        showNotification(`⚠️ ${product.name} уже в корзине ( не более 1 шт.)`);
         return;
     }
 
@@ -1149,7 +1194,7 @@ function addToCart(productId) {
                     </div>
                     <div style="display:flex;align-items:center;gap:6px;">
                   
-                        <span style="color:rgba(255,255,255,0.65);font-size:0.85rem;"x ${item.quantity}</span>
+                        <span style="color:rgba(255,255,255,0.65);font-size:0.85rem;">x ${item.quantity}</span>
                         
                         <button class="cart-qty-btn cart-remove" onclick="removeFromCart(${item.id})">🗑️</button>
                     </div>
@@ -1287,13 +1332,43 @@ function addToCart(productId) {
         }
     }
 
-    // Мобильное меню
-    if (window.innerWidth <= 768) {
-        document.querySelector('.dropbtn').addEventListener('click', function(e) {
-            e.preventDefault();
-            document.querySelector('.dropdown').classList.toggle('active');
+// ========================================
+// 📂 DROPDOWN — открытие/закрытие по клику 20.12.2026
+// ========================================
+ (function initDropdown(){
+     const dropdown = document.querySelector('.dropdown');
+     const dropbtn = document.querySelector('.dropbtn');
+     if (!dropdown || !dropbtn) return;
+
+
+     //Клик по кнопке - переключаем меню
+     dropbtn.addEventListener('click', function(e){
+     e.preventDefault();
+     e.stopPropagation();
+     dropdown.classList.toggle('active');
+     });
+
+     //Клик по любому пункту меню - закрываем
+     dropdown.querySelectorAll('.dropdown-content a').forEach(link => {
+         link.addEventListener('click', function () {
+            dropdown.classList.remove('active');
+            });
         });
-    }
+     //Escape --- ЗАКРЫВАЕМ
+     document.addEventListener('keydown', function(e){
+         if(e.key === 'Escape') dropdown.classList.remove('active');
+         });
+     })();
+
+
+
+    // Мобильное меню - ОТВЕЧАЕТ ЗА ВЫПАДАЮЩИЙ СПИСОК НА ГЛАВНОЙ
+   //    if (window.innerWidth <= 768) {
+  //       document.querySelector('.dropbtn').addEventListener('click', function(e) {
+ //           e.preventDefault();
+//            document.querySelector('.dropdown').classList.toggle('active');
+  //       });
+//    }
 
     // Закрытие модалки товара кликом по фону
     document.getElementById("productModal").addEventListener("click", function(e) {
@@ -1312,31 +1387,34 @@ function addToCart(productId) {
     console.log("🚀 Эмиль Магазин загружен!");
     console.log("📊Доступно товаров:", products.length);
     console.log("📌 На главной отображается только 3 товара");
+
+
+
 </script>
 
 <!-- ===== ФУТЕР / ПРАВОВАЯ ИНФОРМАЦИЯ ===== -->
 <footer class="site-footer">
     <div class="site-footer__inner">
         <p class="site-footer__line">
-            © 2026 UKeys. Все права принадлежат G.Emil и  защищены. Информация на сайте не является публичной офертой.Круглосуточно.
-        </p>
+            © 2027 UKeys.</p>
+               <p class="site-footer__line">Все права принадлежат G.Emil и  защищены.</p>
+               <p class="site-footer__line">Информация на сайте не является публичной офертой.</p>
         <p class="site-footer__line">
-            Используя сайт, вы соглашаетесь с обработкой персональных данных в соответствии
-            с ФЗ-152 «О персональных данных» и <a href="/privacy.html">политикой конфиденциальности</a>.
+            Используя наш сайт вы соглашаетесь <a href="privacy.html"> политикой конфиденциальности </a>.
         </p>
+        <p class="site-footer__line"><a href="disclaimer.html">Отказ от ответственности</a></p>
+
         <p class="site-footer__line">
-            Товар предназначен для обучения специалистов по направлению DevOps и личного использования. Ответственность
-            за применение инструментов лежит на пользователе.
+            Товар предназначен для восстановления работоспособности компьютеров и извлечения информации с поврежденных систем.
         </p>
         <p class="site-footer__thanks">
-           💛 Универсальные Ключи UKeys 💛
+
+     <!-- СЧЕТЧИК_НЕЗАВИСИМЫЙ-----НЕРАБОТАЕТ -->
+    <!--    <img src="/api/visits/badge" alt="Посетителей" style="height:24px; vertical-align:middle;">-->
+💛 Универсальные Ключи UKeys 💛
         </p>
     </div>
 </footer>
-
-
-
-
 
 
 
@@ -1346,18 +1424,44 @@ function addToCart(productId) {
     if (window.chatbotlite && typeof window.chatbotlite.mount === "function") {
       window.chatbotlite.mount({
         endpoint: "/api/chat",
-        title: "Ukey's shop"
+        title: "Задайте ваш вопрос",
+        greeting: "Чем могу вам помочь?",
+          theme: {
+        primary: "#BC13FE"   // ваш акцентный цвет (оранжево-красный)
+      }
       });
     }
   </script>
 
+<!--LiveInternet counter-->
+
+<a href="https://www.liveinternet.ru/click"
+target="_blank"><img id="licntBEB2" width="88" height="31" style="border:0"
+title="LiveInternet: показано число просмотров за 24 часа, посетителей за 24 часа и за сегодня"
+src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAEALAAAAAABAAEAAAIBTAA7"
+alt=""/></a><script>(function(d,s){d.getElementById("licntBEB2").src=
+"https://counter.yadro.ru/hit?t22.8;r"+escape(d.referrer)+
+((typeof(s)=="undefined")?"":";s"+s.width+"*"+s.height+"*"+
+(s.colorDepth?s.colorDepth:s.pixelDepth))+";u"+escape(d.URL)+
+";h"+escape(d.title.substring(0,150))+";"+Math.random()})
+(document,screen)</script><!--/LiveInternet-->
 
 
+<script>fetch('/api/visit', { method: 'POST' }).catch(() => {});</script>
 
 </body>
 </html>
-```
+
 <!-- 
+
+Неоновый голубой: #00F0FF
+
+Неоновый фиолетовый: #BC13FE
+
+Неоновый розовый: #FF10F0
+
+
+
 ## Что добавлено 22.08.2026 ildar
 
 ### 1. Кнопка «📖 Подробнее»

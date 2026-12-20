@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Цвета для красивого вывода
+# bismiLlyahi! Цвета для красивого вывода
 RED='\033[0;31m'
 GREEN='\033[0;32m'
 YELLOW='\033[1;33m'
@@ -8,9 +8,9 @@ BLUE='\033[0;34m'
 NC='\033[0m' # No Color
 
 # Путь к проекту
-PROJECT_DIR="/home/gangster/my-node-app"
+PROJECT_DIR="/var/www/my-node-app"
 SERVER_FILE="$PROJECT_DIR/server.js"
-SERVICE_NAME="node-app"
+SERVICE_NAME="myapp"
 
 # Функция для вывода заголовка
 print_header() {
