@@ -748,17 +748,21 @@
     max-width: 1200px;
     margin: 0 auto;
     text-align: center;
+    display: flex;
+    flex-direction: column; /*все в столбик ----------ПРАВКА ФУТЕРА ВНИЗУ*/
+    align-items: center;
+    gap: 8px;
 }
 
 .site-footer__line {
     color: rgba(255, 255, 255, 0.45);
     font-size: 0.72rem;
     line-height: 1.6;
-    margin: 0 auto 8px auto;
+    margin: 0;
     letter-spacing: 0.2px;
-    max-width: 85%;
-    text-align: justify;
-    text-align-last: center;
+    max-width: 680px;
+    text-align: center;
+    overflow-wrap: break-word;
 }
 
 .site-footer__line a {
@@ -766,6 +770,8 @@
     text-decoration: underline;
     text-underline-offset: 2px;
     transition: color 0.2s ease;
+    white-space: nowrap;
+    display: inline-block;
 }
 
 .site-footer__line a:hover {
@@ -779,6 +785,19 @@
     font-weight: 600;
     letter-spacing: 0.3px;
 }
+
+.site-footer__thanks a {
+     color: inherit;
+     text-decoration: underline;
+     white-space: nowrap;
+     display: inline-block;
+     transition: color 0.2s ease;
+     }
+
+.site-footer__thanks a:hover {
+    color: var(--accent);
+    }
+
 
 
         /* ===== АДАПТАЦИЯ ===== */
@@ -1404,8 +1423,7 @@ function addToCart(productId) {
             © 2027 UKeys.</p>
                <p class="site-footer__line">Все права принадлежат G.Emil и  защищены.</p>
                <p class="site-footer__line">Информация на сайте не является публичной офертой.</p>
-        <p class="site-footer__line">
-            Используя наш сайт вы соглашаетесь <a href="privacy.html"> политикой конфиденциальности </a>.
+        <p class="site-footer__line">Используя наш сайт вы соглашаетесь c<br><a href="privacy.html">политикой конфиденциальности</a>.
         </p>
         <p class="site-footer__line"><a href="disclaimer.html">Отказ от ответственности</a></p>
 
@@ -1416,7 +1434,7 @@ function addToCart(productId) {
 
      <!-- СЧЕТЧИК_НЕЗАВИСИМЫЙ-----НЕРАБОТАЕТ -->
     <!--    <img src="/api/visits/badge" alt="Посетителей" style="height:24px; vertical-align:middle;">-->
-💛 Универсальные Ключи UKeys 💛
+💛Хотите себе крутой сайт - пишите <a href="mailto:ukeyflash@gmail.com?subject=Вопрос с сайта Ukeyflash.ru">ukeyflash@gmail.com</a>💛
         </p>
     </div>
 </footer>
