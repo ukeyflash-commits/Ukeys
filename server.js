@@ -616,7 +616,10 @@ setInterval(cleanExpiredTokens, 60 * 60 * 1000);
  * и письмо-копию админу. Ничего не отправляет.
  * Бросает исключение при ошибке сборки (сломанная корзина).
  */
-async function buildOrderMails(orderData) {
+
+//ОТПРАВКА ПИСЕМ С УВЕДОМЛЕНИЕМ УБРАЛ  async function buildOrderMails(orderData)
+
+function buildOrderMails(orderData) {
     const { name, email, phone, comment, cart, total } = orderData;
 
     const totalNum = Number(total) || 0;
