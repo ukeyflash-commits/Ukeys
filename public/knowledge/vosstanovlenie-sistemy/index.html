@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ukey помог восстановить систему — история | UKeys</title>
+    <meta name="description" content="Windows тормозит, вылетает с ошибками и отказывается работать. Как Ukey восстановил систему без полной переустановки.">
+
+    <link rel="icon" href="/img/favicon_io/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon_io/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon_io/apple-touch-icon.png">
+    <link rel="manifest" href="/img/favicon_io/site.webmanifest">
+    <link rel="stylesheet" href="/knowledge/style.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="nav-container">
+        <a href="/" class="logo">💻 <span>UKey's</span>ваши ключи безопасности</a>
+        <div class="dropdown">
+            <button class="dropbtn">📚 База знаний ▼</button>
+            <div class="dropdown-content">
+                <a href="/knowledge/">📚 База знаний</a>
+                <a href="/linux-live-hack/">🐧 Linux_Live_Hack</a>
+                <a href="/ai-learning/">🤖 AI_Learning</a>
+                <a href="/kali-tools/">🛠️ Kali Tools</a>
+                <a href="/news/">📰 NEWS</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <a href="/knowledge/" class="back-link">← Все разделы</a>
+
+    <article class="article">
+        <div class="article__badge">🛠️ Восстановление</div>
+        <h1 class="article__title">Ukey помог восстановить систему</h1>
+
+        <p class="article__lead">
+            🛠️ Система начала жутко тормозить, вылетать с ошибками, а потом вообще отказалась нормально работать.
+            Переустанавливать было страшно — боялся потерять программы и настройки.
+        </p>
+
+        <div class="article__body">
+            <p>
+                <strong>Ukey</strong> помог восстановить систему без полной переустановки. Загрузился с флешки,
+                запустил восстановление — и Windows ожила! Все файлы на месте, программы работают как раньше.
+                Сэкономил кучу времени и сил.
+            </p>
+
+            <div class="article__quote">
+                «Теперь Ukey лежит у меня как “скорая помощь” для компьютера. Пусть лучше не пригодится, но я спокоен 😌»
+            </div>
+
+            <p>Порядок действий при восстановлении:</p>
+            <ol class="steps">
+                <li>Загрузитесь с Ukey и выберите среду восстановления.</li>
+                <li>Проверьте целостность системных файлов (SFC / DISM).</li>
+                <li>При необходимости откатите систему к точке восстановления.</li>
+                <li>Проверьте диск на ошибки и бэд-блоки.</li>
+                <li>Перезагрузитесь в обычную Windows и убедитесь, что всё работает.</li>
+            </ol>
+
+            <p>
+                Восстановление без переустановки сохраняет <strong>программы, настройки и лицензии</strong> —
+                это быстрее и безопаснее, чем начинать с нуля.
+            </p>
+        </div>
+
+        <div class="cta">
+            <h3>Система ведёт себя странно?</h3>
+            <p>Ukey поможет восстановить Windows без потери настроек.</p>
+            <a href="/" class="cta__btn">🛒 Перейти к Ukey</a>
+        </div>
+
+        <div class="tags">
+            <a href="/knowledge/" class="tag">#Ukey</a>
+            <a href="/knowledge/" class="tag">#восстановлениесистемы</a>
+            <a href="/knowledge/" class="tag">#Windows</a>
+            <a href="/knowledge/" class="tag">#пк</a>
+        </div>
+    </article>
+</div>
+
+<footer class="site-footer">
+    <div class="site-footer__inner">
+        <p class="site-footer__line">© 2027 UKeys.</p>
+        <p class="site-footer__line">Все права принадлежат G.Emil и защищены.</p>
+        <p class="site-footer__line">Информация на сайте не является публичной офертой.</p>
+        <p class="site-footer__line">Используя наш сайт вы соглашаетесь c<br><a href="/privacy.html">политикой конфиденциальности</a>.</p>
+        <p class="site-footer__line"><a href="/disclaimer.html">Отказ от ответственности</a></p>
+      
+        <p class="site-footer__thanks">
+            💛Хотите себе крутой сайт - пишите <a href="mailto:ukeyflash@gmail.com?subject=Вопрос с сайта Ukeyflash.ru">ukeyflash@gmail.com</a>💛
+        </p>
+    </div>
+</footer>
+
+<script>
+    (function initDropdown(){
+        const dropdown = document.querySelector('.dropdown');
+        const dropbtn = document.querySelector('.dropbtn');
+        if (!dropdown || !dropbtn) return;
+        dropbtn.addEventListener('click', function(e){
+            e.preventDefault(); e.stopPropagation();
+            dropdown.classList.toggle('active');
+        });
+        document.addEventListener('click', function(e){
+            if (!dropdown.contains(e.target)) dropdown.classList.remove('active');
+        });
+        document.addEventListener('keydown', function(e){
+            if(e.key === 'Escape') dropdown.classList.remove('active');
+        });
+    })();
+    fetch('/api/visit', { method: 'POST' }).catch(() => {});
+</script>
+
+</body>
+</html>

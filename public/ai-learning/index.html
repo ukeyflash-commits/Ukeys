@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI_Learning — раздел | UKeys</title>
+    <meta name="description" content="AI_Learning: обучение работе с ИИ, нейросети, промпты и практические кейсы.">
+
+    <link rel="icon" href="/img/favicon_io/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon_io/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon_io/apple-touch-icon.png">
+    <link rel="manifest" href="/img/favicon_io/site.webmanifest">
+    <link rel="stylesheet" href="/knowledge/style.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="nav-container">
+        <a href="/" class="logo">💻 <span>UKey's</span>ваши ключи безопасности</a>
+        <div class="dropdown">
+            <button class="dropbtn">📚 База знаний ▼</button>
+            <div class="dropdown-content">
+                <a href="/knowledge/">📚 База знаний</a>
+                <a href="/linux-live-hack/">🐧 Linux_Live_Hack</a>
+                <a href="/ai-learning/">🤖 AI_Learning</a>
+                <a href="/kali-tools/">🛠️ Kali Tools</a>
+                <a href="/news/">📰 NEWS</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <a href="/" class="back-link">← Назад в магазин</a>
+
+    <article class="article">
+        <div class="article__badge">🤖 Раздел</div>
+        <h1 class="article__title">AI_Learning</h1>
+        <p class="article__lead">
+            Обучение работе с искусственным интеллектом: нейросети, промпты и практические кейсы.
+            Раздел наполняется — скоро здесь появятся материалы.
+        </p>
+    </article>
+</div>
+
+<footer class="site-footer">
+    <div class="site-footer__inner">
+        <p class="site-footer__line">© 2027 UKeys.</p>
+        <p class="site-footer__line">Все права принадлежат G.Emil и защищены.</p>
+        <p class="site-footer__line">Информация на сайте не является публичной офертой.</p>
+        <p class="site-footer__line">Используя наш сайт вы соглашаетесь c<br><a href="/privacy.html">политикой конфиденциальности</a>.</p>
+        <p class="site-footer__line"><a href="/disclaimer.html">Отказ от ответственности</a></p>
+        <p class="site-footer__thanks">
+            💛Хотите себе крутой сайт - пишите <a href="mailto:ukeyflash@gmail.com?subject=Вопрос с сайта Ukeyflash.ru">ukeyflash@gmail.com</a>💛
+        </p>
+    </div>
+</footer>
+
+<script>
+    (function initDropdown(){
+        const dropdown = document.querySelector('.dropdown');
+        const dropbtn = document.querySelector('.dropbtn');
+        if (!dropdown || !dropbtn) return;
+        dropbtn.addEventListener('click', function(e){
+            e.preventDefault(); e.stopPropagation();
+            dropdown.classList.toggle('active');
+        });
+        document.addEventListener('click', function(e){
+            if (!dropdown.contains(e.target)) dropdown.classList.remove('active');
+        });
+        document.addEventListener('keydown', function(e){
+            if(e.key === 'Escape') dropdown.classList.remove('active');
+        });
+    })();
+    fetch('/api/visit', { method: 'POST' }).catch(() => {});
+</script>
+
+</body>
+</html>

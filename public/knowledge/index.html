@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>База знаний — истории и инструкции | UKeys</title>
+    <meta name="description" content="База знаний UKeys: реальные истории спасения данных, восстановления Windows, лечения вирусов и работы с офисным пакетом с загрузочной флешки.">
+
+    <link rel="icon" href="/img/favicon_io/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon_io/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon_io/apple-touch-icon.png">
+    <link rel="manifest" href="/img/favicon_io/site.webmanifest">
+    <link rel="stylesheet" href="/knowledge/style.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="nav-container">
+        <a href="/" class="logo">💻 <span>UKey's</span>ваши ключи безопасности</a>
+        <div class="dropdown">
+            <button class="dropbtn">📚 База знаний ▼</button>
+            <div class="dropdown-content">
+                <a href="/knowledge/">📚 База знаний</a>
+                <a href="/linux-live-hack/">🐧 Linux_Live_Hack</a>
+                <a href="/ai-learning/">🤖 AI_Learning</a>
+                <a href="/kali-tools/">🛠️ Kali Tools</a>
+                <a href="/news/">📰 NEWS</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container container--wide">
+    <a href="/" class="back-link">← Назад в магазин</a>
+
+    <div class="article">
+        <div class="article__badge">📚 База знаний</div>
+        <h1 class="article__title">Истории, которые спасли данные</h1>
+        <p class="article__lead">
+            Пять реальных ситуаций, где загрузочный Ukey выручил: от спасения файлов с мёртвой системы
+            до лечения вирусов и запуска офиса с флешки.
+        </p>
+
+        <div class="kb-grid">
+            <a class="kb-card" href="/knowledge/spas-dannye/">
+                <div class="kb-card__emoji">🛟</div>
+                <div class="kb-card__title">Ukey спас мои данные</div>
+                <div class="kb-card__desc">Ноутбук не загружается, а на диске — документы и фото. Как достать файлы.</div>
+                <div class="kb-card__more">Читать →</div>
+            </a>
+
+            <a class="kb-card" href="/knowledge/vosstanovlenie-sistemy/">
+                <div class="kb-card__emoji">🛠️</div>
+                <div class="kb-card__title">Ukey помог восстановить систему</div>
+                <div class="kb-card__desc">Windows тормозит и сыпет ошибками — восстановление без переустановки.</div>
+                <div class="kb-card__more">Читать →</div>
+            </a>
+
+            <a class="kb-card" href="/knowledge/pereustanovka-windows/">
+                <div class="kb-card__emoji">💻</div>
+                <div class="kb-card__title">Ukey помог переустановить Windows</div>
+                <div class="kb-card__desc">Установка Win 7–11 с флешки без «танцев с бубном» и поиска ключей.</div>
+                <div class="kb-card__more">Читать →</div>
+            </a>
+
+            <a class="kb-card" href="/knowledge/virusy/">
+                <div class="kb-card__emoji">🦠</div>
+                <div class="kb-card__title">Ukey вылечил все вирусы</div>
+                <div class="kb-card__desc">Реклама, редиректы, тормоза браузера — чистка из загрузочной среды.</div>
+                <div class="kb-card__more">Читать →</div>
+            </a>
+
+            <a class="kb-card" href="/knowledge/office/">
+                <div class="kb-card__emoji">📄</div>
+                <div class="kb-card__title">Ukey и офисный пакет</div>
+                <div class="kb-card__desc">Поработать с документами на чужом ПК без установки чего-либо.</div>
+                <div class="kb-card__more">Читать →</div>
+            </a>
+        </div>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <div class="site-footer__inner">
+        <p class="site-footer__line">© 2027 UKeys.</p>
+        <p class="site-footer__line">Все права принадлежат G.Emil и защищены.</p>
+        <p class="site-footer__line">Информация на сайте не является публичной офертой.</p>
+        <p class="site-footer__line">Используя наш сайт вы соглашаетесь c<br><a href="/privacy.html">политикой конфиденциальности</a>.</p>
+        <p class="site-footer__line"><a href="/disclaimer.html">Отказ от ответственности</a></p>
+   
+        <p class="site-footer__thanks">
+            💛Хотите себе крутой сайт - пишите <a href="mailto:ukeyflash@gmail.com?subject=Вопрос с сайта Ukeyflash.ru">ukeyflash@gmail.com</a>💛
+        </p>
+    </div>
+</footer>
+
+<script>
+    (function initDropdown(){
+        const dropdown = document.querySelector('.dropdown');
+        const dropbtn = document.querySelector('.dropbtn');
+        if (!dropdown || !dropbtn) return;
+        dropbtn.addEventListener('click', function(e){
+            e.preventDefault(); e.stopPropagation();
+            dropdown.classList.toggle('active');
+        });
+        document.addEventListener('click', function(e){
+            if (!dropdown.contains(e.target)) dropdown.classList.remove('active');
+        });
+        document.addEventListener('keydown', function(e){
+            if(e.key === 'Escape') dropdown.classList.remove('active');
+        });
+    })();
+    fetch('/api/visit', { method: 'POST' }).catch(() => {});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ukey вылечил все вирусы — история | UKeys</title>
+    <meta name="description" content="Реклама, редиректы, тормоза браузера — как Ukey вычистил вирусы из загрузочной среды и вернул системе скорость.">
+
+    <link rel="icon" href="/img/favicon_io/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon_io/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon_io/apple-touch-icon.png">
+    <link rel="manifest" href="/img/favicon_io/site.webmanifest">
+    <link rel="stylesheet" href="/knowledge/style.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="nav-container">
+        <a href="/" class="logo">💻 <span>UKey's</span>ваши ключи безопасности</a>
+        <div class="dropdown">
+            <button class="dropbtn">📚 База знаний ▼</button>
+            <div class="dropdown-content">
+                <a href="/knowledge/">📚 База знаний</a>
+                <a href="/linux-live-hack/">🐧 Linux_Live_Hack</a>
+                <a href="/ai-learning/">🤖 AI_Learning</a>
+                <a href="/kali-tools/">🛠️ Kali Tools</a>
+                <a href="/news/">📰 NEWS</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <a href="/knowledge/" class="back-link">← Все разделы</a>
+
+    <article class="article">
+        <div class="article__badge">🦠 Безопасность</div>
+        <h1 class="article__title">Ukey вылечил все вирусы</h1>
+
+        <p class="article__lead">
+            🦠 Компьютер начал вести себя странно: всплывающая реклама, сами открываются сайты,
+            браузер тормозит. Похоже, подцепил вирусы. Обычные антивирусы что-то находили, но проблема возвращалась.
+        </p>
+
+        <div class="article__body">
+            <p>
+                Решил проверить <strong>Ukey</strong>. Загрузился с флешки, запустил проверку и вычистил всю заразу.
+                После этого система стала работать нормально: реклама пропала, браузер летает.
+                Как будто компьютер заново родился 😄
+            </p>
+
+            <div class="article__quote">
+                «Если у вас тоже “что-то не то” с системой — попробуйте Ukey.»
+            </div>
+
+            <p>Почему проверка из загрузочной среды эффективнее:</p>
+            <ol class="steps">
+                <li>Загрузитесь с Ukey — вирусы не запускаются вместе с системой.</li>
+                <li>Запустите сканеры (CureIt, Kaspersky Virus Removal Tool и др.).</li>
+                <li>Удалите найденные угрозы и вредоносные службы.</li>
+                <li>Проверьте автозагрузку и браузерные расширения.</li>
+                <li>Перезагрузитесь в обычную систему и убедитесь, что реклама ушла.</li>
+            </ol>
+
+            <p>
+                Из загрузочной среды вирус <strong>не может сопротивляться</strong> — он просто не запущен.
+                Поэтому чистка получается полной.
+            </p>
+        </div>
+
+        <div class="cta">
+            <h3>Реклама и тормоза достали?</h3>
+            <p>Ukey вычистит вирусы и вернёт компьютеру скорость.</p>
+            <a href="/" class="cta__btn">🛒 Перейти к Ukey</a>
+        </div>
+
+        <div class="tags">
+            <a href="/knowledge/" class="tag">#Ukey</a>
+            <a href="/knowledge/" class="tag">#вирусы</a>
+            <a href="/knowledge/" class="tag">#чисткаПК</a>
+            <a href="/knowledge/" class="tag">#безопасность</a>
+        </div>
+    </article>
+</div>
+
+<footer class="site-footer">
+    <div class="site-footer__inner">
+        <p class="site-footer__line">© 2027 UKeys.</p>
+        <p class="site-footer__line">Все права принадлежат G.Emil и защищены.</p>
+        <p class="site-footer__line">Информация на сайте не является публичной офертой.</p>
+        <p class="site-footer__line">Используя наш сайт вы соглашаетесь c<br><a href="/privacy.html">политикой конфиденциальности</a>.</p>
+        <p class="site-footer__line"><a href="/disclaimer.html">Отказ от ответственности</a></p>
+     
+        <p class="site-footer__thanks">
+            💛Хотите себе крутой сайт - пишите <a href="mailto:ukeyflash@gmail.com?subject=Вопрос с сайта Ukeyflash.ru">ukeyflash@gmail.com</a>💛
+        </p>
+    </div>
+</footer>
+
+<script>
+    (function initDropdown(){
+        const dropdown = document.querySelector('.dropdown');
+        const dropbtn = document.querySelector('.dropbtn');
+        if (!dropdown || !dropbtn) return;
+        dropbtn.addEventListener('click', function(e){
+            e.preventDefault(); e.stopPropagation();
+            dropdown.classList.toggle('active');
+        });
+        document.addEventListener('click', function(e){
+            if (!dropdown.contains(e.target)) dropdown.classList.remove('active');
+        });
+        document.addEventListener('keydown', function(e){
+            if(e.key === 'Escape') dropdown.classList.remove('active');
+        });
+    })();
+    fetch('/api/visit', { method: 'POST' }).catch(() => {});
+</script>
+
+</body>
+</html>
